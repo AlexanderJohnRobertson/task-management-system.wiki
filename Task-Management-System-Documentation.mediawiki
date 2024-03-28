@@ -105,3 +105,91 @@ The Task Management System is a Python-based web application that manages tasks 
 * Render.com account.
 * JetBrains account.
 * PyCharm must have Flask and Gunicorn installed using PIP Install.
+
+= Installation =
+This section provides Installation instructions for the Task Management System.
+
+Before installing the Task Management System, the prerequisite software must be installed first:
+* For Docker installation and setup instructions, visit the official Docker website:
+** Install Docker on Windows: https://docs.docker.com/desktop/install/windows-install/ 
+** Install Docker on macOS: https://docs.docker.com/desktop/install/mac-install/ 
+** Install Docker on Linux: https://docs.docker.com/desktop/install/linux-install/ , https://docs.docker.com/desktop/install/debian/ , https://docs.docker.com/desktop/install/fedora/ , https://docs.docker.com/desktop/install/ubuntu/ , https://docs.docker.com/desktop/install/archlinux/ . 
+** Full Docker Documentation: https://docs.docker.com/manuals/ 
+** Download Docker: https://www.docker.com/products/docker-desktop/ 
+* For PyCharm installation and setup, visit the official JetBrains PyCharm website: 
+** Installation Guide: https://www.jetbrains.com/help/pycharm/installation-guide.html 
+** Full PyCharm Documentation: https://www.jetbrains.com/help/pycharm/getting-started.html 
+* Use PIP to install Flask and Gunicorn if they have not already been installed.
+* For Flask install and setup instructions and documentation, visit the official Flask website: https://flask.palletsprojects.com/en/3.0.x/ 
+* For Gunicorn install and setup instructions and documentation, visit the official Gunicorn website: https://docs.gunicorn.org/en/stable/ 
+* For Python 3.12 interpreter installation and setup instructions and documentation, visit the official Python website:
+** Python 3.12 documentation: https://docs.python.org/3/index.html 
+** Python Installation Instructions: https://python.land/installing-python 
+** Python Wiki: https://wiki.python.org/moin/ 
+** Python 3.12 download links: https://www.python.org/downloads/release/python-3120/ and https://www.python.org/downloads/
+** Python Tutorials: https://www.learnpython.org/ 
+* For Git download, installation and setup instructions and documentation, visit the official Git website:
+** Git documentation and setup instructions: https://git-scm.com/doc
+** Git download link: https://git-scm.com/downloads 
+* For GitHub Desktop installation and setup instructions and documentation, visit the official GitHub Desktop website:
+** GitHub Desktop download link: https://desktop.github.com/ 
+** GitHub Desktop documentation: https://docs.github.com/en/desktop
+* For GitHub Documentation and instruction manuals, visit the official GitHub website: 
+** Documentation and manuals: https://docs.github.com/en 
+** GitHub website: https://github.com/ 
+* For Render.com instructions, manuals and documentation visit the Render.com official website: 
+** Documentation: Docs + Quickstarts | Render Docs 
+** Render.com: https://render.com/ 
+* For SQLite Studio and SQLite Download and documentation please visit the official SQLite Studio and SQLite websites:
+** SQLite Studio download: https://sqlitestudio.pl/ 
+** SQLite Documentation: https://www.sqlite.org/docs.html 
+** SQLite Tutorials: https://www.sqlitetutorial.net/ 
+* For the HTML documentation and manuals, please visit the official HTML website: https://html.spec.whatwg.org/ 
+* For the CSS documentation and manuals, visit the official CSS website: https://www.w3.org/TR/CSS/#css 
+* For CSS tutorials, visit https://www.w3schools.com/Css/ 
+* For the JavaScript documentation, manuals and tutorials, visit the official JavaScript website and tutorial websites:
+** Official websites: https://www.javascript.com/ and https://ecma-international.org/publications-and-standards/standards/ecma-262/ 
+** Documentation: https://devdocs.io/javascript/ 
+** JavaScript Tutorials: https://www.w3schools.com/js/DEFAULT.asp 
+* For Mozilla Firefox Download and documentation, visit the official Mozilla Firefox website:
+** Documentation: https://developer.mozilla.org/en-US/docs/Mozilla/Firefox and https://support.mozilla.org/en-US/products/firefox/get-started
+** Download: https://www.mozilla.org/en-GB/firefox/new/ 
+* For Google Chrome download and documentation, visit the official Google Chrome website: 
+** Documentation: https://developer.chrome.com/docs/ 
+** Help Manual: https://support.google.com/chrome/?hl=en#topic=7439538 
+** Download: https://www.google.co.uk/chrome/ 
+* For Microsoft Edge Documentation and download, visit the Microsoft Edge official webpage: 
+** Documentation: https://learn.microsoft.com/en-us/microsoft-edge/ 
+** Help: https://support.microsoft.com/en-us/microsoft-edge 
+** Download: https://www.microsoft.com/en-us/edge/download?form=MA13FJ 
+* For Safari Download and Documentation, visit the official Safari Website:
+** Documentation: https://developer.apple.com/documentation/safari-release-notes 
+** Support: https://support.apple.com/safari 
+** Download: https://support.apple.com/downloads/safari 
+* For the Windows Subsystem for Linux documentation, visit the WSL official website:
+** Documentation: https://learn.microsoft.com/en-us/windows/wsl/ 
+* For the Hyper-V manuals, visit the official Microsoft Website:
+** Windows 10: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/ 
+** Windows 11: https://techcommunity.microsoft.com/t5/educator-developer-blog/step-by-step-enabling-hyper-v-for-use-on-windows-11/ba-p/3745905 
+* For download, manuals and documentation on Windows, visit the official Microsoft Windows website:
+** Documentation: https://learn.microsoft.com/en-us/windows/ 
+** Windows 11: https://support.microsoft.com/en-us/windows/meet-windows-11-the-basics-a7519756-6807-41e4-be66-ed3b2c0abe0d 
+** Windows 11 Support: https://support.microsoft.com/en-us/meetwindows11 
+** Windows 11 Download: https://www.microsoft.com/en-gb/software-download/windows11/ 
+** Windows 10: https://support.microsoft.com/en-us/microsoft-edge/quick-start-guides-for-windows-10-surface-book-and-microsoft-edge-4e603411-16ad-73f7-0923-5aa3d327bb59 
+** Windows 10 Download: https://www.microsoft.com/en-gb/software-download/windows10 
+* For macOS documentation and manuals, please visit the official Apple macOS website: 
+** User Guide: https://support.apple.com/en-gb/guide/mac-help/welcome/mac 
+** Manuals: https://support.apple.com/manuals/macos 
+** Download (Requires a Mac): https://support.apple.com/en-us/102662 
+* For Linux documentations and downloads, visit the official pages of the Linux distributions:
+** Linux Kernel Documentation: https://www.kernel.org/doc/html/latest/ 
+** Ubuntu documentation: https://docs.ubuntu.com/ 
+** Ubuntu Download: https://ubuntu.com/download 
+** Debian Documentation: https://www.debian.org/doc/ 
+** Debian Download: https://www.debian.org/distrib/ 
+** Fedora Documentation: https://docs.fedoraproject.org/en-US/docs/ 
+** Fedora Download: https://www.fedoraproject.org/en/workstation/download and https://docs.fedoraproject.org/en-US/fedora/latest/fedora-downloads-info/ 
+** Arch Linux Documentation: https://wiki.archlinux.org/ and https://wiki.archlinux.org/title/Installation_guide 
+** Arch Linux Download: https://archlinux.org/download/ 
+	 
