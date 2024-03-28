@@ -20,3 +20,33 @@ The Task Management System is a Python-based web application that manages tasks 
 * Mozilla Firefox System Requirements: 1GHz processor (CPU), 2GB RAM, 500 MB disk space (Mozilla, 2024).
 * Microsoft Edge is bundled with Windows 10 and 11 (Microsoft, 2024).
 * Google Chrome System Requirements: Windows 10 or 11, Intel Pentium 4 processor (CPU) or AMD equivalent (Google, 2024).
+
+== Docker Deployment (macOS) ==
+* Docker is compatible with most recent versions of macOS (Docker, Inc., 2024).
+* Docker is compatible with Apple Silicon chips (CPUs) such as M1, M1 Pro, M1 Max, M1 Ultra, M2, M2 Pro, M2 Max, M2 Ultra, M3, M3 Pro, M3 Max and future Apple Silicon processors (Docker, Inc., 2024).
+* Docker is compatible with most recent Intel CPUs in Macs with Intel chips (Docker, Inc., 2024).
+* 4 GB RAM (Docker, Inc., 2024) (more RAM may be required if scaled)
+* 100 GB disk space for Docker as Docker can take up large amounts of disk space (Kinda Code, 2022).
+* 152 MB disk space for Task Management System container (may increase if database is large)
+* Internet Connection.
+* Tested web browsers include Mozilla Firefox, Microsoft Edge, Google Chrome and Safari but should run on other web browsers too.
+* Mozilla Firefox System Requirements: macOS 10.15 or later (Catalina), Intel or Apple Silicon processor (CPU), 512 MB RAM, 200 MB disk space (Mozilla, 2024).
+* Google Chrome System Requirements: macOS Catalina 10.15 and up (Google, 2024).
+* Safari System Requirements: Safari is bundled with macOS (Apple, 2024).
+
+== Docker Deployment (Linux) ==
+* Supported Linux Distributions: Ubuntu, Debian, Fedora (Docker, Inc., 2024).
+* 64-bit kernel and processor (CPU) for virtualisation (Docker, Inc., 2024).
+* KVM virtualization support (Docker, Inc., 2024).
+* QEMU 5.2 or later (Docker, Inc., 2024).
+* systemd init system (Docker, Inc., 2024).
+* Gnome, KDE, or MATE Desktop environment (Docker, Inc., 2024).
+* 4 GB RAM (Docker, Inc., 2024) (more RAM may be required if application is scaled).
+* Configuring ID mapping in user namespaces enabled (Docker, Inc., 2024).
+* Initialize pass recommended for credentials management (Docker, Inc., 2024).
+* 100 GB disk space for Docker as Docker can take up large amounts of disk space (Kinda Code, 2022).
+* 152 MB disk space for Task Management System container (may increase if database is large)
+* Internet Connection.
+* Tested web browsers include Mozilla Firefox, Microsoft Edge, Google Chrome and Safari but should run on other web browsers too.
+* Mozilla Firefox System Requirements: Following libraries and packages must be installed: glibc 2.17 or higher, GTK+ 3.14 or higher, libglib 2.42 or higher, libstdc++ 4.8.1 or higher, X.Org 1.0 or higher (1.7 or higher is recommended), DBus 1.0 or higher, NetworkManager 0.7 or higher, PulseAudio.  Mozilla Firefox is bundled with some Linux distributions (Mozilla, 2024).
+* Google Chrome System Requirements: 64-bit Ubuntu 18.04+, Debian 10+, openSUSE 15.2+, or Fedora Linux 32+, SSE3 capable Intel Pentium 4 or later processor (CPU) or AMD equivalent (Google, 2024).
