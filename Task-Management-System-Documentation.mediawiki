@@ -193,3 +193,16 @@ Before installing the Task Management System, the prerequisite software must be 
 ** Arch Linux Documentation: https://wiki.archlinux.org/ and https://wiki.archlinux.org/title/Installation_guide 
 ** Arch Linux Download: https://archlinux.org/download/ 
 	 
+== Setup Render.com Deployment == 
+To set up the Render.com deployment, you just need a device that connects to the internet and a recent version of a web browser installed.
+
+The clean installation of the Task Management System is available on Render.com here: https://task-management-system-clean-install.onrender.com/setup .
+
+Another version of the Task Management System with example data, users, tasks and projects is available here: https://task-management-system-hnmb.onrender.com/ 
+
+The username for the Root user is Root and the password is TaskManagement123#
+The username for an administrator is barneyPurpleDinosaur and the password is BabyBop123#
+The username for a standard user is Birmingham888 and the password is SouthSide123@
+
+When you click the first link, you will be redirected to the setup page.
+
