@@ -48,3 +48,60 @@ The Task Management System is a Python-based web application that manages tasks 
 * Tested web browsers include Mozilla Firefox, Microsoft Edge, Google Chrome and Safari but should run on other web browsers too.
 * Mozilla Firefox System Requirements: Following libraries and packages must be installed: glibc 2.17 or higher, GTK+ 3.14 or higher, libglib 2.42 or higher, libstdc++ 4.8.1 or higher, X.Org 1.0 or higher (1.7 or higher is recommended), DBus 1.0 or higher, NetworkManager 0.7 or higher, PulseAudio.  Mozilla Firefox is bundled with some Linux distributions (Mozilla, 2024).
 * Google Chrome System Requirements: 64-bit Ubuntu 18.04+, Debian 10+, openSUSE 15.2+, or Fedora Linux 32+, SSE3 capable Intel Pentium 4 or later processor (CPU) or AMD equivalent (Google, 2024).
+
+== Render.com (online) ==
+* Any device with compatible browser, operating system and internet connection.
+* Examples of devices include workstations, desktop and laptop computers running Windows, Linux, macOS or ChromeOS, Smartphones running Android and iOS, Tablets and iPads running Android, iOS and iPadOS, Macs running macOS, Chromebooks running ChromeOS, Raspberry Pi etc.
+* Tested browsers include Mozilla Firefox, Microsoft Edge, Safari and Google Chrome.  Task Management System should be accessible on other browsers too.
+
+== Building and deploying from source code (Windows) ==
+* Internet connection to clone git repository.
+* Software: Windows 10 1809 or later or Windows 11, Python 3.12 Interpreter, Python IDE (PyCharm Recommended), Git (to commit to your own git repository (required for Render.com deployments), Docker (for containerisation deployments), GitHub Desktop SQLite Studio.  You could try other Python IDEs, containerisation platforms and git clients but may require modifications to the code, Dockerfile etc. and may result in compatibility issues as they have not been tested.
+* PyCharm System Requirements (Jetbrains, 2024):
+** 4 GB RAM (8 GB RAM recommended).
+** Any modern processor (CPU) – Multi-core CPU recommended.
+** 3.5 GB Disk Space (5 GB Disk Space on Solid State Drive (SSD) recommended).
+** 1024x768 screen resolution (1920x1080 or higher recommended).
+* Docker System Requirements: See above.
+* Web Browser System Requirements: See above.
+* GitHub Desktop and Git System Requirements: Windows 10 64-bit or Windows 11 (GitHub, 2024).
+* GitHub account (GitHub, 2024).
+* Docker Hub account (Docker, Inc., 2024).
+* Render.com account (Render.com, 2023).
+* JetBrains account (Jetbrains, n.d.).
+* PyCharm must have Flask and Gunicorn installed using PIP Install.
+
+== Building and deploying from source code (macOS) ==
+
+* Internet connection to clone git repository and deployment.
+* Software: macOS 12.0 (Monterey) or later, Python 3.12 Interpreter, Python IDE (PyCharm Recommended), Git (to commit to your own git repository (required for Render.com deployments), Docker (for containerisation deployments), GitHub Desktop SQLite Studio.  You could try other Python IDEs, containerisation platforms and git clients but may require modifications to the code, Dockerfile etc. and may result in compatibility issues as they have not been tested.
+* PyCharm System Requirements:
+** 4 GB RAM (8 GB RAM recommended).
+** Any modern processor (CPU) – Multi-core CPU recommended.
+** 3.5 GB Disk Space (5 GB Disk Space on Solid State Drive (SSD) recommended).
+** 1024x768 screen resolution (1920x1080 or higher recommended).
+* Docker System Requirements: See above.
+* Web Browser System Requirements: See above.
+* GitHub Desktop and Git System Requirements: macOS 10.13 (High Sierra) or later.
+* GitHub account.
+* Docker Hub account.
+* Render.com account.
+* JetBrains account.
+* PyCharm must have Flask and Gunicorn installed using PIP Install.
+
+== Building and deploying from source code (Linux) ==
+* Internet connection to clone git repository and deployment.
+* Software Any Linux distribution that supports KDE or Gnome DE (e.g. Ubuntu, Debian, RHEL etc.), Linux Distribution must include GLIBC 2.27 or later, Python 3.12 Interpreter, Python IDE (PyCharm Recommended), Git (to commit to your own git repository (required for Render.com deployments), Docker (for containerisation deployments), GitHub Desktop, SQLite Studio.  You could try other Python IDEs, containerisation platforms and git clients but may require modifications to the code, Dockerfile etc. and may result in compatibility issues as they have not been tested.
+* PyCharm System Requirements:
+** 4 GB RAM (8 GB RAM recommended).
+** Any modern processor (CPU) – Multi-core CPU recommended.
+** 3.5 GB Disk Space (5 GB Disk Space on Solid State Drive (SSD) recommended).
+** 1024x768 screen resolution (1920x1080 or higher recommended).
+* Docker System Requirements: See above.
+* Web Browser System Requirements: See above.
+* GitHub Desktop is not supported on Linux.  Git is supported.
+* GitHub account.
+* Docker Hub account.
+* Render.com account.
+* JetBrains account.
+* PyCharm must have Flask and Gunicorn installed using PIP Install.
