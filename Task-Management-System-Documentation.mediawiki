@@ -3,3 +3,20 @@
 = Introduction =
 The Task Management System is a Python-based web application that manages tasks and projects for an organization to help the organisation keep track of tasks and their associated projects.  Features include a database that contains three tables (one with a list of tasks, another with a list of projects and thirdly with a list of users), user roles (Administrator, Root User, Standard User), Create, Read, Update and Delete functionality for tasks, projects and users.  Administrators have full control of the Task Management system (Add, Update, View and Delete tasks and projects, manage other users (change account type and password, view details of all users, delete users, block and unblock users), factory reset the Task Management System, and manage their own account.  Standard users are restricted therefore can only add and view tasks and projects, view and manage their own account.  Standard users cannot update or delete tasks and projects, view and manage other users or factory reset the Task Management system.  For security, authentication is required for all users and all accounts are password protected.  The passwords are encrypted and stored as hashes in the database in the event the application or database gets hacked, randomly generated session IDs authenticate each session, Passwords are required to have minimum length of 10 characters and must contain at least one uppercase letter, one lowercase letter, one number, one special character and must not be a common password.  The Task Management System is cross-platform and can run as a container on a computer or server running Windows, Mac OS or Linux with Docker installed, hosted online as a web service on hosting sites such as Render.com linked to a GitHub repository (It could also be hosted on other web hosting platforms that are compatible with Python 3.12, Flask and Gunicorn).  You can also deploy the Task Management System directly from its source code by cloning its Git repository, run app.py in a suitable Python IDE such as PyCharm and have the Python 3.12 interpreter installed on your computer, then deploy on a containerisation platform of your choice such as Docker (others may require the Dockerfile to be replaced with their own containerisation file) or on a web hosting platform such as Render.com.
 
+= System Requirements =
+== Docker Deployment (Windows) ==
+* Computer must meet the system requirements to run Docker and a compatible web browser.
+* 64 Bit Windows 10 Home, Professional, Enterprise or Education 21H2 (build 19044) or later or Windows 11 Home, Professional, Enterprise or Education version 22H2 or later (Docker, Inc., 2024).
+* Docker Desktop and compatible web browser installed.
+* Windows Subsystem for Linux (WSL) 2 feature enabled with a Linux operating system installed (Available from the Microsoft Store) or Hyper-V and Windows Containers features enabled (Docker, Inc., 2024). 
+* Professional and Enterprise editions of Windows are required to run Windows containers (Docker, Inc., 2024).
+* 64-bit processor (CPU) with Second Level Address Translation (SLAT) (Docker, Inc., 2024) (Extended Page Table (EPT) in Intel processors, Rapid Virtualisation Indexing (RVI) in AMD processors) (Gibb, 2011).
+* 4GB system RAM (Docker, Inc., 2024) (More may be required if application is scaled).
+* Hardware Virtualisation enabled in computer BIOS (Docker, Inc., 2024).
+* Internet connection.
+* Tested web browsers include Mozilla Firefox, Microsoft Edge, Google Chrome and Safari but should run on other web browsers too.
+* 152 MB disk space for Task Management System container (may increase if database is large) 
+* 100 GB disk space for Docker as Docker can take up large amounts of disk space (Kinda Code, 2022).
+* Mozilla Firefox System Requirements: 1GHz processor (CPU), 2GB RAM, 500 MB disk space (Mozilla, 2024).
+* Microsoft Edge is bundled with Windows 10 and 11 (Microsoft, 2024).
+* Google Chrome System Requirements: Windows 10 or 11, Intel Pentium 4 processor (CPU) or AMD equivalent (Google, 2024).
