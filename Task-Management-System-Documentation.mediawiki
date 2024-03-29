@@ -205,4 +205,4 @@ The username for an administrator is barneyPurpleDinosaur and the password is Ba
 The username for a standard user is Birmingham888 and the password is SouthSide123@
 
 When you click the first link, you will be redirected to the setup page.
-
+[[images/Picture1]]
