@@ -389,8 +389,29 @@ To fix this, change the port number in the app.py code below the if __name__ == 
 ==== Suggested Modifications ====
 ===== Editing the List of Common Password to be Banned =====
 You can change the list of common passwords in the commonPasswords global variable.
-Open app.py in PyCharm edit the global variable on lines 29-41, save the edit, run the application to test it,  if it works, you can commit to your git repository or Docker repository for deployment.
+Open app.py in PyCharm edit the global variable on lines 29-41, save the edit, run the application to test it,  if it works, you can commit to your git repository or Docker repository for deployment. [[images/Picture86.png]]
 
+===== Changing the Email Content =====
+You can change the email domain, email address, email password and email content for the automated emails that are sent during setup and when an administrator resets a user password.
 
+Open app.py in PyCharm edit the sendEmail function on lines 43-53 for the email that is sent when an administrator resets a user’s password and the setupEmail function on lines 55-65.  You can change  save the edit, run the application to test it,  if it works, you can commit to your git repository or Docker repository for deployment.
+[[images/Picture87.png]]
+[[images/Picture88.png]]
+
+===== Testing Experimental Features =====
+You can test new features in the Task Management System’s source code.  Add functionality (Backend code) to experimental features in the three test page functions (testpage (line 1626), testpage2 (line 1631) and testpage3 (line 1637)) in app.py.  Every function has a Flask route() decorator above it to specify the paths for the test page URLs.
+
+[[images/Picture89.png]]
+[[images/Picture90.png]]
+[[images/Picture91.png]]
+
+The frontend HTML files for the webpages and forms are in the templates folder.
+You can test new features on testpage.html, testpage2.html and test3.html.  You can also test new user interface designs here.  If you wish to test new changes to the CSS files for the UI, you should create a test CSS file, link it to the test page and test CSS style changes to the UI in the test copies of the CSS files to prevent unwanted changes and damage to the main files.
+
+[[images/Picture92.png]]
+
+Once satisfied with feature tests and UI tests, you can integrate the changes into the main application features.
+
+=== Unit Testing the Task Management System Source Code ===
 
 
