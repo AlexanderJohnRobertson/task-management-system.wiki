@@ -299,4 +299,21 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 ## If you had to install any missing requirements, make sure both requirements are selected and click “Install”.  Wait for requirements to install. [[images/Picture34.png]]
 ## If the prompt to install the requirements does not appear in the PyCharm IDE, use the PyCharm terminal to install Flask and Gunicorn by entering the following commands: pip install flask and then pip install gunicorn.  Wait for the pip installations to complete. [[images/Picture35.png]][[images/Picture36.png]][[images/Picture37.png]]
 
+=== Setting up the PyCharm Environment (Linux) ===
+# Delete the venv directory and confirm deletion. [[images/Picture38.png]][[images/Picture39.png]]
+# Select the Python Interpreter (Method 1)
+## Click link to “Configure Python Interpreter” then “Add New Interpreter” then “Add Local Interpreter”. [[images/Picture40.png]] 
+## Select ”New” for Environment, PyCharm will automatically select the task-management-system or task-management-system-clean-install directory and create a new. venv folder containing the Python virtual environment.  Make sure that the location of the Base Interpreter is the location where the Python 3.12 is installed on your computer.  Then click “OK”.[[images/Picture41.png]]
+## Click on the link to “Install Requirements” when it appears.  If this doesn’t appear, enter the PIP commands pip install flask and pip install gunicorn into the PyCharm Terminal and wait for the modules to install as an alternative method.[[images/Picture42.png]]
+## Make sure ”Flask” and ”Gunicorn” checkboxes are selected then click ”Install”. [[images/Picture43.png]][[images/Picture44.png]]
+# Select the Python Interpreter (Method 2)
+## After deleting the venv folder, a link to “Create a virtual environment using requirements.txt” will appear.  Click this link. [[images/Picture45.png]]
+## The Location, Base Interpreter and Dependencies should automatically be set up in the Creating Virtual Environment popup window.  Make sure the location is set to the path of the task-management-system/venv or task-management-system-clean-install/venv, the Base Interpreter path is set to the location of the Python 3.12 interpreter install location on your computer and the Dependencies path is set to task-management-system/requirements.txt or task-management-system-clean-install/requirements.txt.  Then click ”OK”,  Wait for PyCharm to create the virtual environment and install the dependencies and requirements. [[images/Picture46.png]]
+
+=== Setting up the PyCharm environment (macOS) ===
+
+
+
+
+
 
