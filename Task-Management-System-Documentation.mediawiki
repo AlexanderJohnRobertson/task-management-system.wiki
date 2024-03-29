@@ -337,7 +337,13 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 
 === Run the Task Management System from PyCharm ===
 
+# Run the application by clicking the play ▷ button (Run ‘Flask (app.py)’ Shift+F10 on Linux and Windows, ^R on macOS). [[images/Picture67.png]]
+# Click the blue link (http://<ip-address>) in the Python console. [[images/Picture68.png]]
+# The Task Management System is now available in your web browser. [[images/Picture69.png]]
+# Troubleshooting tip: If you get an “Address already in use” error, this means the port is already in use by another application or process.[[images/Picture70.png]]
+To fix this, change the port number in the app.py code below the if __name__ == '__main__': function, Line 1645 (may be different if you have modified the code) port = int(os.environ.get('PORT', 5000)) #port number for example to port = int(os.environ.get('PORT', 5100)) #port number.
+[[images/Picture71.png]]
+[[images/Picture72.png]]
 
-
-
+== Setting up and pushing to Git repository (Version Control) ==
 
