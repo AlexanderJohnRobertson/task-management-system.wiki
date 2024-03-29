@@ -613,3 +613,149 @@ To log out, simply click the “Log Out" button in the top right corner of the n
 # You will now be unable to log in proving that your account has been deleted.  Instead, you will receive an error message saying, “Username does not exist” (See second screenshot). [[images/Picture187.png]][[images/Picture188.png]]
 
 == Managing Users and Administrative Tasks – Administrators and Root User Only ==
+Please Note: Only administrators and Root Users have access to  these features.  Standard users will be denied access and will receive an Access Denied error.
+[[images/Picture189.png]]
+
+=== View the List of Users as a Table (Administrators and Root User Only) ===
+# Select “View Users” from the “Manage Users” dropdown menu.[[images/Picture190.png]]
+# You will be redirected to the View Users page that displays a list of Users as a table with their details.[[images/Picture191.png]][[images/Picture192.png]]
+
+=== Change User Account Type (Administrators and Root Users Only) ===
+Instructions for changing user account types between Administrator and Standard.
+# Select “Change User Type” from the “Manage Users” dropdown menu. [[images/Picture192.png]]
+# You will be redirected to the Change User Account Type form page.
+# Fill in the Change User Account Type form:
+## Username – the username of the account to be changed.
+## User Account Type – Type “Administrator” or “Standard” (case sensitive).
+# Click the “Change User Account Type” button.[[images/Picture193.png]]
+# You will be redirected to the View Users page showing the updated user type.  A message will be displayed saying “Account type changed successfully”. [[images/Picture194.png]] 
+
+=== Delete a User (Administrators and Root Users Only) ===
+'''WARNING:  DELETING A USER WILL BE PERMANENT.'''
+# Select “Delete User” from the “Manage Users” dropdown menu.[[images/Picture195.png]] 
+# You will be redirected to the Change User Account Type form page.
+# Fill in the Change User Account Type form:
+## Username – the username of the account to be changed.
+# Click the “Delete User” button.[[images/Picture196.png]]
+# You will be redirected to the View Users page.  A message will be displayed saying “User deleted successfully”.  [[images/Picture197.png]]
+
+=== Blocking a User (Administrators and Root Users Only) ===
+# Select “Block User” from the “Manage Users” dropdown menu.[[images/Picture198.png]]
+# You will be redirected to the Block User form page.
+# Fill in the Block User form:
+## Username – the username of the account to be blocked.
+# Click the “Block User” button.[[images/Picture199.png]]
+# You will be redirected to the View Users page.  A message will be displayed saying “User blocked successfully!”. The user’s blocked status will be changed to “Yes”.[[images/Picture200.png]]
+# The blocked user will now be unable to log in.  Instead, they will receive an error message “You have been blocked. Please contact the administrator.”.[[images/Picture200.png]]
+
+=== Unblocking a User (Administrators and Root Users Only) ===
+# Select “Unblock User” from the “Manage Users” dropdown menu.[[images/Picture201.png]]
+# You will be redirected to the Unblock User form page.
+# Fill in the Unblock User form:
+## Username – the username of the account to be unblocked.  In the example, we will unblock the same user that we blocked in the previous step.
+# Click the “Unblock User” button.[[images/Picture201.png]]
+# You will be redirected to the View Users page.  A message will be displayed saying “User unblocked successfully!”. The user’s blocked status will be changed to “No”.[[images/Picture202.png]]
+# The unblocked user can now log in successfully.[[images/Picture203.png]]
+
+=== Changing Another User’s Password (Administrators and Root Users Only) ===
+# Select “Change User Password” from the “Manage Users” dropdown menu.[[images/Picture203.png]]
+# You will be redirected to the Change User Password form page.
+# Fill in the Change User Password form:
+## Username – the username of the account to have their password changed.  
+## New Password – Enter the new password here.  Password must meet the following requirements: Minimum length of 10 characters, at least one uppercase letter, one lowercase letter, one number and one special character.  Special characters must be ASCII characters as UTF and Unicode characters are not supported in emailing the new passwords to users and will result in an error.  The password must not be a common password.
+# Click the “Change User Password” button.[[images/Picture204.png]]
+# You will be redirected to the View Users page.  A message will be displayed saying “Password Changed successfully!”. 
+# An email will automatically be sent to the user’s email address.[[images/Picture205.png]]
+
+=== Factory Resetting the Task Management System (Administrators and Root Users Only) ===
+'''WARNINING: THIS WILL BE PERMANENT.  ALL DATA WILL BE LOST.  IF YOU WANT TO KEEP THE DATA MAKE A BACKUP FIRST.'''
+# Select “Reset Task Management System” from the “Manage Users” dropdown menu.[[images/Picture206.png]]
+# You will be redirected to the Reset Task Management System form page.
+# Fill in the Reset Task Management System form:
+## Administrator Password – Must be the password of your administrator or Root account – A security measure to prevent unauthorized and malicious factory resets resulting in unauthorized data loss.
+## Confirm Password – Re-enter your password.  Security measure to prevent accidental factory resets resulting in accidental data loss.
+# Click the “Reset Task Management System” button.[[images/Picture207.png]]
+# The Task Management System will be factory reset and all data (projects, tasks and users) will be wiped.  You will be redirected to the Setup page.  A message will appear saying “Task Management System Reset Successfully!” above the setup form. [[images/Picture208.png]]
+# Fill in the Setup form (see First Time Setup) for full instructions.[[images/Picture209.png]]
+# The Task Management System has been reset and is ready for use again.[[images/Picture210.png]]
+
+== Task Management System on Mobile Devices. ==
+The Task Management System is a responsive web application and will therefore be displayed differently on mobile devices and displays that are too small or the resolution is too low to display the full navbar or tables.  On these devices, the dropdown menus in the navbar can be accessed through a hamburger menu in the top right corner of the webpages.  Each task, project and user are displayed in individual card like tables instead of the full table on mobile devices and small displays. 
+[[images/Picture211.png]]
+[[images/Picture212.png]]
+[[images/Picture213.png]]
+[[images/Picture214.png]]
+[[images/Picture215.png]]
+[[images/Picture216.png]]
+[[images/Picture217.png]]
+[[images/Picture218.png]]
+[[images/Picture219.png]]
+[[images/Picture220.png]]
+[[images/Picture221.png]]
+[[images/Picture222.png]]
+[[images/Picture223.png]]
+[[images/Picture224.png]]
+[[images/Picture225.png]]
+[[images/Picture226.png]]
+[[images/Picture227.png]]
+[[images/Picture228.png]]
+[[images/Picture229.png]]
+
+= Security Features = 
+The Task Management System has several built-in security features to protect data and prevent unauthorized access, use and misuse.
+# User Roles – There are two main user roles: Standard User and Administrator.  The Root user created during setup is an administrator.  Administrators have full control of the Task Management System while standard users can only add and view tasks, add and view tasks and manage their own account.  Standard users cannot update or delete tasks, update or delete projects, manage other users or perform administrative tasks.
+# Passwords - All accounts are password protected. 
+# Password Requirements – Passwords must be a minimum of 10 characters, have at least one capital letter, one lowercase letter, one number, one special character and must not be a common password.  This makes it more difficult to guess and crack the passwords.
+# Password encryption – All passwords are stored securely on the database as SHA3 512-bit hashes.  These hashes are rehashed several times to make it near impossible to decrypt them to obtain the password in the event the database gets hacked.
+# Maximum 3 failed login attempts – The user is automatically blocked after three failed login attempts by entering the incorrect password.  This also helps prevent automated password cracking, guessing and brute force attacks.  The user can only be unblocked by another administrator.
+# Authentication – Once the user logs in using the correct username and password (which is checked in the database), a cookie containing the user’s username and another cookie containing the session ID are stored in the user’s browser.  The session ID is randomly generated every time the user logs into the Task Management System and is also stored in the database.  The cookie containing the username must match the username in the database and the cookie containing the session ID must match the session ID in the database for the user to be authenticated and granted access to the Task Management System or else an Access Denied error message will appear instead.  When the user logs out, the cookies containing the username and session ID are cleared and the session ID is cleared from the database.
+# Sanitisation – the SQL statements executed in the Python code are sanitised to prevent SQL injection attacks.
+
+= References =
+Apple, 2024. Safari Support. [Online] 
+Available at: https://support.apple.com/safari
+[Accessed 28 March 2024].
+Docker, Inc., 2024. Docker Docs - Install Docker Desktop on Linux. [Online] 
+Available at: https://docs.docker.com/desktop/install/linux-install/
+[Accessed 28 March 2024].
+Docker, Inc., 2024. Docker Docs - Install Docker Desktop on Mac. [Online] 
+Available at: https://docs.docker.com/desktop/install/mac-install/
+[Accessed 28 March 2024].
+Docker, Inc., 2024. Docker Docs - Install Docker Desktop on Windows. [Online] 
+Available at: https://docs.docker.com/desktop/install/windows-install/
+[Accessed 28 March 2023].
+Docker, Inc., 2024. Docker Hub - Develop faster. Run anywhere.. [Online] 
+Available at: https://hub.docker.com/
+[Accessed 28 March 2024].
+Gibb, T., 2011. How-To Geek. [Online] 
+Available at: https://www.howtogeek.com/73318/how-to-check-if-your-cpu-supports-second-level-address-translation-slat/
+[Accessed 28 March 2024].
+GitHub, 2024. Let’s build from here. [Online] 
+Available at: https://github.com/
+[Accessed 28 March 2024].
+GitHub, 2024. Supported operating systems for GitHub Desktop. [Online] 
+Available at: https://docs.github.com/en/desktop/overview/supported-operating-systems-for-github-desktop
+[Accessed 28 March 2024].
+Google, 2024. Chrome browser system requirements. [Online] 
+Available at: https://support.google.com/chrome/a/answer/7100626?hl=en
+[Accessed 28 March 2024].
+Jetbrains, 2024. Install PyCharm. [Online] 
+Available at: https://www.jetbrains.com/help/pycharm/installation-guide.html
+[Accessed 28 March 2024].
+Jetbrains, n.d. Welcome to JetBrains Account. [Online] 
+Available at: https://account.jetbrains.com/login
+[Accessed 28 March 2024].
+Kinda Code, 2022. Docker Deskktop system requirements (Windows, macOS). [Online] 
+Available at: https://www.kindacode.com/article/docker-desktop-system-requirements-windows-macos/
+[Accessed 28 March 2024].
+Microsoft, 2024. Microsoft Edge supported Operating Systems. [Online] 
+Available at: https://learn.microsoft.com/en-us/deployedge/microsoft-edge-supported-operating-systems
+[Accessed 28 March 2024].
+Mozilla, 2024. Firefox System Requirements. [Online] 
+Available at: https://www.mozilla.org/en-US/firefox/124.0.1/system-requirements/
+[Accessed 28 March 2024].
+Render.com, 2023. Render - Your fastest path to production. [Online] 
+Available at: https://render.com/
+[Accessed 28 March 2024].
+
+
