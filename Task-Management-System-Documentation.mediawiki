@@ -414,4 +414,14 @@ Once satisfied with feature tests and UI tests, you can integrate the changes in
 
 === Unit Testing the Task Management System Source Code ===
 
+# Open unitTestTaskManagementSystem.py in PyCharm. [[images/Picture93.png]]
+# Change “TaskManagementSystem” or “TaskManagementSystem_Clean_Install” to “Current File”. [[images/Picture94.png]]
+# Run the current file. [[images/Picture95.png]]
+# If the Taks Management System passes all the unit tests, then you will receive a message saying “OK” in the Python console. [[images/Picture96.png]]
+# If the Task Management System fails one or more of the unit tests, you will receive an error message in the Python console saying “Failure”, “<Error Message>, “FAILED”.  A Test Results tree will appear next to the Python console that navigates to the unit test that failed. [[images/Picture97.png]]
+# Fix the code that is causing the unit test to fail.
+# Re-Run the unit tests.
+# Add new unit tests to the TestRoutes class below the setup function to unit test new features.
+[[images/Picture98.png]]
 
+=== Deploy online using Render.com or other webhosting service using a Continuous Integration / Continuous Deployment (CI/CD) Pipeline. ===
