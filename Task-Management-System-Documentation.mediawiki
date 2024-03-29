@@ -485,4 +485,83 @@ To log out, simply click the “Log Out" button in the top right corner of the n
 # You are now able to use the Task Management System.
 
 == Create Account ==
+# Click the “Create Account” button in the navbar in the top right corner. [[images/Picture141.png]]
+# Fill in the Create Account form with your details then click the “Create Account” button.  Please note that the password must be at least 10 characters long, have at least one uppercase letter, one lowercase letter, one number and one special character and must not be a common password.  Non-ASCII characters such as UTF and Unicode characters are allowed as an email is not automatically sent in this case. [[images/Picture142.png]]
+# The user is redirected to their user home page and are now ready to use the Task Management System.  Please note that new user accounts are created as a standard user by default for security purposes therefore there are restrictions on standard accounts.  A standard account can add and view tasks, add and view projects, view and change their own account details except for their account type and block status.  An administrator account and the Root user both have full control over the Task Management System and therefore can add, view, update and delete tasks, add, view, update and delete projects, manage other users and view other user details and perform administrative tasks.  Administrators and the Root user can change the account type of other users, block and unblock users and factory reset the Task Management System.[[images/Picture143.png]]
+# The Task Management System is ready for use.
 
+== Manage Projects ==
+=== Create a New Project ===
+# Select “Create Project” from the “Manage Projects” dropdown menu.[[images/Picture144.png]]
+# You will be redirected to the Add New Project form.
+# Fill in the details of the new project in the Add New Project form.  All fields are mandatory.
+## The Project ID must be a whole number.  All project IDs must be unique.
+## The Title is the project title.  Any character is accepted.  Foreign languages are supported.
+## The Description text field contains the project description.  Any Unicode character is supported and foreign languages and writing systems are supported.
+## The Assigned Tasks field is where you enter a list of tasks separated by a comma.  Unicode characters, foreign languages and writing systems are supported.
+# Click the “Add Project” button.[[images/Picture145.png]]
+# You will be redirected to the View Projects page where you can view the list of projects as a table.[[images/Picture145.png]]
+
+=== View Projects ===
+# You can view the list of projects as a table by clicking “View Projects” in the “Manage Projects” dropdown menu. [[images/Picture146.png]]
+# You will be redirected to the View Projects that displays a table of all the projects.  See the two screenshots for examples.[[images/Picture147.png]]
+# Select "Create Project" from "Manage Projects" dropdown menu. [[images/Picture147.png]]
+
+=== Update a Project – Administrators and Root User Only ===
+# Select “Update Project” from the “Manage Projects” dropdown menu.[[images/Picture148.png]]
+# You will be redirected to the Update Project form.
+# Fill in the details of the new project in the Add New Project form.  All fields are mandatory.
+## The Project ID must be a whole number.  All project IDs must be unique.
+## The Title is the project title.  Any character is accepted.  Foreign languages are supported.
+## The Description text field contains the project description.  Any Unicode character is supported and foreign languages and writing systems are supported.
+## The Assigned Tasks field is where you enter a list of tasks separated by a comma.  Unicode characters, foreign languages and writing systems are supported.[[images/Picture149.png]]
+# Click the “Update Project” button.
+# You will be redirected to the View Projects page where you can view the updated project.[[images/Picture149.png]]
+
+=== Delete a Project – Administrators and Root User Only ===
+# Select “Delete Project” from the “Manage Projects” dropdown menu.[[images/Picture150.png]]
+# You will be redirected to the Delete Project form.
+# Enter both the Project ID and Project Title into the form.  The Project ID and Project Title must match to help prevent accidental deletion.  In the example screenshot, Project 2 will be deleted.[[images/Picture151.png]]
+# Click the “Delete Project” button.
+# You will be redirected to the View Projects page, and you will see that the project has been deleted from the database.[[images/Picture152.png]]
+
+== Manage Tasks ==
+=== Create a New Task ===
+# Select “Create Task” from the “Manage Tasks” dropdown menu.[[images/Picture152.png]]
+# You will be redirected to the Add New Task form.
+# Fill in the details of the new task in the Add New Task form.  All fields are mandatory.
+## Task ID must be a whole number and unique.
+## Title is the title of the task.  Unicode, foreign languages and writing systems are supported.
+## Description it the description of the task.  This text field is resizable and supports Unicode, foreign languages and writing systems.
+## Due Date is the date the project is due.  Must be in the format DD/MM/YYYY. Click the calendar icon in the date field for the menu to appear to select a date.[[images/Picture153.png]]
+## Priority is how urgently the task must be completed.  Priority can only be “High”, “Medium” or “Low” and is case sensitive.
+## Status is the status of the task.  Status can only be “Not Started”, “Planned”, “In Progress”, “Completed”, “Overdue”, or “Cancelled” and is case sensitive.
+## The Project ID must be a whole number and correspond to the Project ID of a project stored in the Task Management System’s database.
+# Then click the “Add Task” button.[[images/Picture154.png]]
+# You will be redirected to the View Tasks page that displays all the tasks as a table. The task you have added will be available here. [[images/Picture155.png]]
+
+=== View Tasks ===
+# Select “View Tasks” from the “Manage Tasks” dropdown menu.[[images/Picture156.png]]
+# You will be redirected to the View Tasks page that displays a list of tasks and details of each task as a table.[[images/Picture157.png]]
+
+=== Update Tasks – Administrators and Root User Only ===
+# Select “Update Task” from the “Manage Tasks” dropdown menu.[[images/Picture158.png]]
+# Fill in the details of the new task in the Update Task form.  All fields are mandatory.
+## Task ID must be a whole number and unique.
+## Title is the title of the task.  Unicode, foreign languages and writing systems are supported.
+## Description it the description of the task.  This text field is resizable and supports Unicode, foreign languages and writing systems.
+## Due Date is the date the project is due.  Must be in the format DD/MM/YYYY. Click the calendar icon in the date field for the menu to appear to select a date. [[images/Picture159.png]]
+## Priority is how urgently the task must be completed.  Priority can only be “High”, “Medium” or “Low” and is case sensitive.
+## Status is the status of the task.  Status can only be “Not Started”, “Planned”, “In Progress”, “Completed”, “Overdue”, or “Cancelled” and is case sensitive.
+## The Project ID must be a whole number and correspond to the Project ID of a project stored in the Task Management System’s database.
+# Then click the “Update Task” button.[[images/Picture160.png]]
+# You will be redirected to the View Tasks page where you can view the updated task.[[images/Picture161.png]]
+
+== Delete Tasks – Administrators and Root users only. ==
+# Select “Delete Task” from the “Manage Tasks” dropdown menu.[[images/Picture162.png]]
+# You will be redirected to the Delete Task form.
+# Enter both the Task ID and Task Title into the form.  The Task ID and Task Title must match to help prevent accidental deletion.  In the example screenshot, Task 4 will be deleted.[[images/Picture163.png]]
+# Click the “Delete Task” button.
+# You will be redirected to the View Tasks page, and you will see that the task (Task 4 in this case) has been deleted from the database.[[images/Picture164.png]]
+
+== Managing Your Account ==
