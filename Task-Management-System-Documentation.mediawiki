@@ -474,3 +474,15 @@ This section is for deploying the Task Management System online using a webhosti
 # The Task Management System is now ready for use.
 
 == Logging out ==
+To log out, simply click the “Log Out" button in the top right corner of the navbar.  You will be redirected to the Task Management System landing page.
+[[images/Picture137.png]]
+[[images/Picture138.png]]
+
+== Logging In ==
+# Click the “Log In” button in the navbar in the top right corner.[[images/Picture139.png]]
+# Enter your username and password and click “Log In”. '''WARNING: If you enter the wrong password three or more times in a row, your account will be automatically blocked for security reasons. You will need to contact an administrator or Root user to unblock your account.'''[[images/Picture139.png]]
+# You will be redirected to the User home page.[[images/Picture140.png]]
+# You are now able to use the Task Management System.
+
+== Create Account ==
+
