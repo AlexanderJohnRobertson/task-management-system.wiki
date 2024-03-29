@@ -312,6 +312,22 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 
 === Setting up the PyCharm environment (macOS) ===
 
+# Delete the venv directory then confirm the delete by clicking “OK”. [[images/Picture47.png]][[images/Picture48.png]]
+# Method 1: 
+## select “Configure Python Interpreter” > “Add New Interpreter” > “Add Local Interpreter”. [[images/Picture49.png]]
+## Select Environment as “New” (This should be automatically selected).  The environment location path will be automatically set to the location of the task-management-system/venv or task-management-system-clean-install/venv directory and The Base Interpreter path should be to the location where Python 3.12 is installed on your Mac.  Then click “OK”.  Wait for PyCharm to create the virtual environment. [[images/Picture50.png]]
+## Select “Use Python 3.12 (task-management-system-clean-install)” or “Use Python 3.12 (task-management-system)”. [[images/Picture51.png]]
+## Select “Install requirements”.  [[images/Picture52.png]]
+## Make sure “Flask” and “Gunicorn” checkboxes are both selected then click “Install Requirements”. [[images/Picture53.png]].
+## Wait for requirements to install.
+## Alternatively, instead of clicking “Install Requirements” you can enter “pip install flask” and “pip install gunicorn” into the PyCharm terminal. [[images/Picture54.png]][[images/Picture55.png]]
+# Method 2:
+## Wait for “No Python interpreter configured for this project” error to appear above the code.  Then click “Use <path/to/task-management-system-clean-install/.venv/Scripts/python.exe>” or “Use <path/to/task-management-system/.venv/Scripts/python.exe>” [[images/Picture56.png]]
+## Then click “Create a virtual environment using requirements.txt”. [[images/Picture57.png]]
+## The Location, Base interpreter and Dependencies paths are automatically generated.  The Location should be” </Path/to/task-management-system-clean-install/venv> or </Path/to/task-management-system/venv>, the Base interpreter should be the path to the location where the Python 3.12 interpreter is installed on your Mac and Dependencies should be </Path/to/task-management-system-clean-install/requirements.txt> or </Path/to/task-management-system/requirements.txt>.  then click “OK” and wait for PyCharm to create the virtual environment. [[images/Picture58.png]]
+
+===Setting up the Flask Configuration===
+
 
 
 
