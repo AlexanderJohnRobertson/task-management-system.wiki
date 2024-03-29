@@ -276,4 +276,10 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 === Open the PyCharm Project ===
 # Open PyCharm.
 # On the Welcome to PyCharm screen, select ‘Open’. [[images/Picture19.png]]
-# Navigate to the location of the cloned Git repository and select the “task-management-system-clean-install” or “task-management-system” folder then click “OK”.
+# Navigate to the location of the cloned Git repository and select the “task-management-system-clean-install” or “task-management-system” folder then click “OK”. [[images/Picture19.png]]
+# Click “Trust Project”. [[images/Picture20.png]]
+# Wait for PyCharm to load the project and then click on “app.py” – the main Python file in the Task Management System. [[images/Picture21.png]]
+
+=== Setting up the PyCharm environment (Windows) ===
+# Delete the. venv folder and select “Delete” to confirm. [[images/Picture22.png]][[images/Picture23.png]]
+# 
