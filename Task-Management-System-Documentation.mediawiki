@@ -281,5 +281,5 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 # Wait for PyCharm to load the project and then click on “app.py” – the main Python file in the Task Management System. [[images/Picture21.png]]
 
 === Setting up the PyCharm environment (Windows) ===
-# Delete the. venv folder and select “Delete” to confirm. [[images/Picture22.png]][[images/Picture23.png]]
+# Delete the. venv folder and select “Delete” to confirm. [[images/Picture22.png]][[images/Picture23.png]][[images/Picture24.png]]
 # 
