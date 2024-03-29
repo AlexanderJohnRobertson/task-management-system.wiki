@@ -206,3 +206,14 @@ The username for a standard user is Birmingham888 and the password is SouthSide1
 
 When you click the first link, you will be redirected to the setup page.
 [[images/Picture1b.png]]
+
+Fill in the fields in the form then click the Create Root User button.  The Root username cannot be changed.  The password must be a minimum length of 10 characters, have at least one capital letter, one lowercase letter, one number and one special character (ASCII characters only).  The password must not be a common password.  See the screenshot below for an example.
+
+[[images/Picture2.png]]
+
+The Root user will then be redirected to the Home page and will be logged in to the Task Management System.  The root user will automatically receive an email with their password sent to the email address entered in the setup form.
+
+[[images/Picture3.png]]
+
+[[images/Picture4.png]]
+The Task Management System is now ready for use.
