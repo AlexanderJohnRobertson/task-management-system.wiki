@@ -646,44 +646,41 @@ Instructions for changing user account types between Administrator and Standard.
 ## Username – the username of the account to be blocked.
 # Click the “Block User” button.[[images/Picture199.png]]
 # You will be redirected to the View Users page.  A message will be displayed saying “User blocked successfully!”. The user’s blocked status will be changed to “Yes”.[[images/Picture200.png]]
-# The blocked user will now be unable to log in.  Instead, they will receive an error message “You have been blocked. Please contact the administrator.”.[[images/Picture200.png]]
+# The blocked user will now be unable to log in.  Instead, they will receive an error message “You have been blocked. Please contact the administrator.”.[[images/Picture201.png]]
 
 === Unblocking a User (Administrators and Root Users Only) ===
-# Select “Unblock User” from the “Manage Users” dropdown menu.[[images/Picture201.png]]
+# Select “Unblock User” from the “Manage Users” dropdown menu.[[images/Picture202.png]]
 # You will be redirected to the Unblock User form page.
 # Fill in the Unblock User form:
 ## Username – the username of the account to be unblocked.  In the example, we will unblock the same user that we blocked in the previous step.
-# Click the “Unblock User” button.[[images/Picture201.png]]
-# You will be redirected to the View Users page.  A message will be displayed saying “User unblocked successfully!”. The user’s blocked status will be changed to “No”.[[images/Picture202.png]]
-# The unblocked user can now log in successfully.[[images/Picture203.png]]
+# Click the “Unblock User” button.[[images/Picture203.png]]
+# You will be redirected to the View Users page.  A message will be displayed saying “User unblocked successfully!”. The user’s blocked status will be changed to “No”.[[images/Picture204.png]]
+# The unblocked user can now log in successfully.[[images/Picture205.png]]
 
 === Changing Another User’s Password (Administrators and Root Users Only) ===
-# Select “Change User Password” from the “Manage Users” dropdown menu.[[images/Picture203.png]]
+# Select “Change User Password” from the “Manage Users” dropdown menu.[[images/Picture206.png]]
 # You will be redirected to the Change User Password form page.
 # Fill in the Change User Password form:
 ## Username – the username of the account to have their password changed.  
 ## New Password – Enter the new password here.  Password must meet the following requirements: Minimum length of 10 characters, at least one uppercase letter, one lowercase letter, one number and one special character.  Special characters must be ASCII characters as UTF and Unicode characters are not supported in emailing the new passwords to users and will result in an error.  The password must not be a common password.
-# Click the “Change User Password” button.[[images/Picture204.png]]
+# Click the “Change User Password” button.[[images/Picture207.png]]
 # You will be redirected to the View Users page.  A message will be displayed saying “Password Changed successfully!”. 
-# An email will automatically be sent to the user’s email address.[[images/Picture205.png]]
+# An email will automatically be sent to the user’s email address.[[images/Picture208.png]]
 
 === Factory Resetting the Task Management System (Administrators and Root Users Only) ===
 '''WARNINING: THIS WILL BE PERMANENT.  ALL DATA WILL BE LOST.  IF YOU WANT TO KEEP THE DATA MAKE A BACKUP FIRST.'''
-# Select “Reset Task Management System” from the “Manage Users” dropdown menu.[[images/Picture206.png]]
+# Select “Reset Task Management System” from the “Manage Users” dropdown menu.[[images/Picture209.png]]
 # You will be redirected to the Reset Task Management System form page.
 # Fill in the Reset Task Management System form:
 ## Administrator Password – Must be the password of your administrator or Root account – A security measure to prevent unauthorized and malicious factory resets resulting in unauthorized data loss.
 ## Confirm Password – Re-enter your password.  Security measure to prevent accidental factory resets resulting in accidental data loss.
-# Click the “Reset Task Management System” button.[[images/Picture207.png]]
-# The Task Management System will be factory reset and all data (projects, tasks and users) will be wiped.  You will be redirected to the Setup page.  A message will appear saying “Task Management System Reset Successfully!” above the setup form. [[images/Picture208.png]]
-# Fill in the Setup form (see First Time Setup) for full instructions.[[images/Picture209.png]]
-# The Task Management System has been reset and is ready for use again.[[images/Picture210.png]]
+# Click the “Reset Task Management System” button.[[images/Picture210.png]]
+# The Task Management System will be factory reset and all data (projects, tasks and users) will be wiped.  You will be redirected to the Setup page.  A message will appear saying “Task Management System Reset Successfully!” above the setup form. [[images/Picture211.png]]
+# Fill in the Setup form (see First Time Setup) for full instructions.[[images/Picture212.png]]
+# The Task Management System has been reset and is ready for use again.[[images/Picture213.png]]
 
 == Task Management System on Mobile Devices. ==
 The Task Management System is a responsive web application and will therefore be displayed differently on mobile devices and displays that are too small or the resolution is too low to display the full navbar or tables.  On these devices, the dropdown menus in the navbar can be accessed through a hamburger menu in the top right corner of the webpages.  Each task, project and user are displayed in individual card like tables instead of the full table on mobile devices and small displays. 
-[[images/Picture211.png]]
-[[images/Picture212.png]]
-[[images/Picture213.png]]
 [[images/Picture214.png]]
 [[images/Picture215.png]]
 [[images/Picture216.png]]
@@ -700,6 +697,9 @@ The Task Management System is a responsive web application and will therefore be
 [[images/Picture227.png]]
 [[images/Picture228.png]]
 [[images/Picture229.png]]
+[[images/Picture230.png]]
+[[images/Picture231.png]]
+[[images/Picture232.png]]
 
 = Security Features = 
 The Task Management System has several built-in security features to protect data and prevent unauthorized access, use and misuse.
