@@ -345,5 +345,9 @@ To fix this, change the port number in the app.py code below the if __name__ == 
 [[images/Picture71.png]]
 [[images/Picture72.png]]
 
-== Setting up and pushing to Git repository (Version Control) ==
+=== Setting up and pushing to Git repository (Version Control) ===
+# Make sure hidden files are visible on your computer’s file browser.
+## Windows:
+### Select the … icon in File Explorer.
+
 
