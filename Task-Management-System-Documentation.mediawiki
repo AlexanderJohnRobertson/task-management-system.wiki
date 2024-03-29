@@ -450,3 +450,21 @@ This section is for deploying the Task Management System online using a webhosti
 [[images/Picture120.png]]
 
 === Deploy using Docker or other containerisation platforms ===
+# Open the folder containing the source code for the Task Management System. [[images/Picture121.png]]
+# Open the folder containing the Task Management System in the Terminal, PowerShell or Command Prompt.  Alternatively navigate to the folder from within the terminal if your operating system’s file browser doesn’t support this feature. [[images/Picture122.png]][[images/Picture123.png]]
+# Build the Docker image by entering the command “docker build -t <your-docker-username>/taskmanagementsystemcleaninstall:latest .” or docker build -t <your-docker-username>/taskmanagementsystem:latest .”.
+# Run the Docker container by entering the command “docker container run -d -p 5000:5000 <your-docker-username>/taskmanagementsystemcleaninstall:latest” or “docker container run -d -p 5000:5000 <your-docker-username>/taskmanagementsystemcleaninstall:latest”.
+# Use the command “docker ps” to verify that the container is running. [[images/Picture124.png]]
+# View the running container(s) in the Containers tab in Docker Desktop. [[images/Picture125.png]]
+# Click on the Port(s) to view the running Task Management System container in your web browser. [[images/Picture126.png]][[images/Picture127.png]]
+# View the images on the Images tab in Docker Desktop.[[images/Picture128.png]]
+# Push the image to Docker Hub. [[images/Picture129.png]]
+# View the image in Docker Hub. [[images/Picture130.png]][[images/Picture131.png]]
+# Troubleshooting tips:
+## Make sure there is one space and a full stop (.) at the end of the Docker build command or else the build will fail.
+## If the build fails and you encounter an error message in the terminal (ERROR: failed to solve: error from sender: context canceled) when entering the docker build command, consider closing PyCharm and re-run the docker build command.  Use the computer terminal instead of the PyCharm terminal.  There is a bug that sometimes causes PyCharm to interfere with Docker. [[images/Picture132.png]]
+## If you receive an error message that the port is already in use when you enter the docker container run command, then change the port number (in red) before the colon and re-run the docker container run command.  E.g. change “docker container run -d -p 5000:5000 <your-docker-username>/taskmanagementsystemcleaninstall:latest” to “docker container run -d -p 5100:5000 <your-docker-username>/taskmanagementsystemcleaninstall:latest”.
+
+= Using the Task Management System =
+== First Time Setup ==
+
