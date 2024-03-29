@@ -260,3 +260,35 @@ These are instructions on how to install and set up the Task Management System a
 Instructions to download the Task Management System source code from GitHub repository and build and deploy the application from scratch.  Using this method, you can modify the source code to suit your organisation’s needs such as modifying, adding or removing features, changing the architecture, password requirements, database design, automatic email messages and domain, user interface design or experiment with new features.  You can also choose a deployment platform of your own choice however this may require you to make modifications to the source code and files.
 
 '''WARNING: ONLY MODIFY THE SOURCE CODE IF YOU HAVE EXPERIENCE WITH AND UNDERSTAND PYTHON 3, SQL, SQLITE, HTML, CSS, JAVASCRIPT, FLASK, DOCKER AND DOCKERFILES, GUNICORN AND GIT.  EDITING THESE FILES WITHOUT THE RIGHT KNOWHOW MAY DAMAGE THE TASK MANAGEMENT SYSTEM, RENDERING THE APPLICATION INOPERABLE AND/OR CORRUPT THE DATABASE RESULTING IN PERMANENT DATA LOSS!  ALWAYS BACK UP THE ORIGIONAL APPLICATION AND USE VERSION CONTROL ON YOUR OWN GIT REPOSITORY IN CASE THE APPLICATION GETS DAMAGED.  THE SOFTWARE AUTHOUR CANNOT BE HELD RESPONSIBLE FOR DAMAGE CAUSED BY A THIRD PARTY MODIFYING THE SOURCE CODE.'''
+
+=== Prerequisits ===
+To modify, build and deploy the Task Management System from scratch, you will need the following software installed on your computer:
+* Windows 10, Windows 11, macOS 12.0 (Monterey) or a supported distribution of Linux (Ubuntu, Debian, RHEL etc.)
+* Windows Subsystem for Linux (WSL) or Hyper-V features enabled if using Windows and a compatible version of Linux installed in WSL (see above)
+* PyCharm IDE 
+* Python 3.12 interpreter
+* SQLite Studio
+* Git
+* Docker
+* Compatible web browser (Firefox, Google Chrome, Microsoft Edge, Safari etc.)
+
+=== Downloading from the GitHub repository ===
+Firstly, you will need to download the Task Management System from the GitHub repository by cloning the repository using the git clone command in the Terminal / PowerShell / Command Prompt.
+Link to GitHub repository for clean install: https://github.com/AlexanderJohnRobertson/task-management-system-clean-install.git 
+Link to GitHub repository for Task Management System with example data, users, tasks and projects: https://github.com/AlexanderJohnRobertson/task-management-system.git  (The username for the Root user is Root and the password is TaskManagement123# ,
+The username for an administrator is barneyPurpleDinosaur and the password is BabyBop123# ,
+The username for a standard user is Birmingham888 and the password is SouthSide123@ ).
+
+Enter the following git command into the computer Terminal / PowerShell / Command Prompt to clone and download the Task Management System as a clean install: git clone https://github.com/AlexanderJohnRobertson/task-management-system-clean-install.git 
+
+Enter the following git command into the computer Terminal / PowerShell / Command Prompt to clone and download the Task Management System with example data, users, tasks and projects: git clone https://github.com/AlexanderJohnRobertson/task-management-system.git
+
+[[images/Picture17.png]]
+[[images/Picture18.png]]
+
+=== Open the PyCharm Project ===
+# Open PyCharm.
+# On the Welcome to PyCharm screen, select ‘Open’.
+
+[[images/Picture19.png]]
+# Navigate to the location of the cloned Git repository and select the “task-management-system-clean-install” or “task-management-system” folder then click “OK”.
