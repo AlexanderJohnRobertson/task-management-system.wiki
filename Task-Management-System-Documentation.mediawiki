@@ -425,3 +425,28 @@ Once satisfied with feature tests and UI tests, you can integrate the changes in
 [[images/Picture98.png]]
 
 === Deploy online using Render.com or other webhosting service using a Continuous Integration / Continuous Deployment (CI/CD) Pipeline. ===
+This section is for deploying the Task Management System online using a webhosting service using a Continuous Integration / Continuous Deployment (CI/CD) Pipeline.  Render.com will be used in the given instructions however other platforms could also be used.
+
+# Go to Render.com: https://render.com/ 
+# Create a Reender.com account if you don’t already have one or sign in to your existing account.
+# Go to your Render.com Dashboard. [[images/Picture99.png]][[images/Picture100.png]]
+# Select “New” then “Web Service”. [[images/Picture101.png]]
+# Select "Build and deploy from a Git repository” and then click “Next”.[[images/Picture102.png]]
+# Connect the Git repository that you created in the previous steps for Setting up and pushing to a Git repository.  Choose the repository from the list then click “Connect”.[[images/Picture103.png]]
+# Set the Name to an appropriate name for the Task Management System deployment, the Region, Branch of your Git repository, Set the Runtime to “Python 3”.  Make sure the Build Command is set to “pip install -r requirements.txt” and the Start Command is set to "gunicorn app:app”.  [[images/Picture104.png]][[images/Picture105.png]]
+# Set the Instance Type to a subscription dependent on your organisation's needs. [[images/Picture106.png]]
+# Click “Create Web Service”. [[images/Picture107.png]]
+# Wait for Render.com to build and deploy the Task Management Web Service [[images/Picture108.png]][[images/Picture109.png]]
+# The Task Management Web Service deployment is now live.  Click the link to view the web service.[[images/Picture110.png]][[images/Picture111.png]]
+# The Task Management System Web Service is now ready to set up and use.
+# You have now created a Continuous Integration / Continuous Deployment (CI/CD) Pipeline with PyCharm (Code and test (e.g. unit testing))  Git  GitHub  Render.com (Build, Deploy and Release)  Task Management System as the process is automated as soon as you push to the Git repository from the PyCharm terminal, the Task Management System is deployed on Render.com.  Render.com automatically detects new commits and pushes to the Git repository and will then automatically rebuild and redeploy the application.
+[[images/Picture112.png]]
+[[images/Picture113.png]]
+[[images/Picture114.png]]
+[[images/Picture115.png]]
+[[images/Picture116.png]]
+[[images/Picture117.png]]
+[[images/Picture118.png]]
+[[images/Picture119.png]]
+
+=== Deploy using Docker or other containerisation platforms ===
