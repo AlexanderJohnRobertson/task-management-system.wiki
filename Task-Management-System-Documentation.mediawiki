@@ -295,8 +295,8 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 ## Select “Current File” then “Edit Configurations…”. [[images/Picture30.png]]
 ## Click “Add new run configuration…” and select “Flask Server” from the drop-down menu. [[images/Picture31.png]]
 ## Set the target to “App.py”, Set “FLASK_ENV:” to “development” and enable “FLASK_DEBUG”.  Make sure the Python interpreter is selected in “Python Interpreter”.  Then click “OK”. [[images/Picture32.png]].
-## Install any missing requirements if you get a message that they ae missing by clicking “Install requirements”. [[images/Picture31.png]]
-## If you had to install any missing requirements, make sure both requirements are selected and click “Install”.  Wait for requirements to install. [[images/Picture32.png]]
-## If the prompt to install the requirements does not appear in the PyCharm IDE, use the PyCharm terminal to install Flask and Gunicorn by entering the following commands: pip install flask and then pip install gunicorn.  Wait for the pip installations to complete. [[images/Picture33.png]][[images/Picture34.png]][[images/Picture35.png]]
+## Install any missing requirements if you get a message that they ae missing by clicking “Install requirements”. [[images/Picture33.png]]
+## If you had to install any missing requirements, make sure both requirements are selected and click “Install”.  Wait for requirements to install. [[images/Picture34.png]]
+## If the prompt to install the requirements does not appear in the PyCharm IDE, use the PyCharm terminal to install Flask and Gunicorn by entering the following commands: pip install flask and then pip install gunicorn.  Wait for the pip installations to complete. [[images/Picture35.png]][[images/Picture36.png]][[images/Picture37.png]]
 
 
