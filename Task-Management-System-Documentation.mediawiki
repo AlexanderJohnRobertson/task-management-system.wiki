@@ -289,6 +289,5 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 === Open the PyCharm Project ===
 # Open PyCharm.
 # On the Welcome to PyCharm screen, select ‘Open’.
-
-[[images/Picture19.png]]
+   [[images/Picture19.png]]
 # Navigate to the location of the cloned Git repository and select the “task-management-system-clean-install” or “task-management-system” folder then click “OK”.
