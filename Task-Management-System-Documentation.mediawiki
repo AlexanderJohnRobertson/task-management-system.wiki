@@ -282,4 +282,21 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 
 === Setting up the PyCharm environment (Windows) ===
 # Delete the. venv folder and select “Delete” to confirm. [[images/Picture22.png]][[images/Picture23.png]][[images/Picture24.png]]
-# 
+# Set up a new Python interpreter for the project. 
+## Select the Settings (⚙️icon in the top right corner of PyCharm IDE) then click “⚙️Settings…” in the menu. [[images/Picture25.png]]
+## In the settings menu select “Project: task-management-system” or “Project: task-management-system-clean-install” > “Python Interpreter”.
+## Select “Add Interpreter” next to “Python Interpreter” and then “Add Local Interpreter…” on the drop-down menu.
+## Select “No Interpreter” from the drop-down menu.[[images/Picture26.png]]
+## Then select "Add Local Interpreter” from the “Add Interpreter” drop-down menu. [[images/Picture27.png]]
+## Select “Environment: New” radio button and PyCharm will automatically create a new. venv directory for the Python Virtual Environment.  Make sure the Base Interpreter is set to the location path of the Python3.12 interpreter installed on the computer.  Then click “OK”.[[images/Picture28.png]]
+## Wait for the virtual environment to be created then click OK again.
+## Click the link to use the Python Interpreter you have created in the new. venv directory. [[images/Picture29.png]]
+# Set up Flask configuration.
+## Select “Current File” then “Edit Configurations…”. [[images/Picture30.png]]
+## Click “Add new run configuration…” and select “Flask Server” from the drop-down menu. [[images/Picture31.png]]
+## Set the target to “App.py”, Set “FLASK_ENV:” to “development” and enable “FLASK_DEBUG”.  Make sure the Python interpreter is selected in “Python Interpreter”.  Then click “OK”. [[images/Picture32.png]].
+## Install any missing requirements if you get a message that they ae missing by clicking “Install requirements”. [[images/Picture31.png]]
+## If you had to install any missing requirements, make sure both requirements are selected and click “Install”.  Wait for requirements to install. [[images/Picture32.png]]
+## If the prompt to install the requirements does not appear in the PyCharm IDE, use the PyCharm terminal to install Flask and Gunicorn by entering the following commands: pip install flask and then pip install gunicorn.  Wait for the pip installations to complete. [[images/Picture33.png]][[images/Picture34.png]][[images/Picture35.png]]
+
+
