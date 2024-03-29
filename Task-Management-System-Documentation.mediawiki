@@ -326,8 +326,16 @@ Enter the following git command into the computer Terminal / PowerShell / Comman
 ## Then click “Create a virtual environment using requirements.txt”. [[images/Picture57.png]]
 ## The Location, Base interpreter and Dependencies paths are automatically generated.  The Location should be” </Path/to/task-management-system-clean-install/venv> or </Path/to/task-management-system/venv>, the Base interpreter should be the path to the location where the Python 3.12 interpreter is installed on your Mac and Dependencies should be </Path/to/task-management-system-clean-install/requirements.txt> or </Path/to/task-management-system/requirements.txt>.  then click “OK” and wait for PyCharm to create the virtual environment. [[images/Picture58.png]]
 
-===Setting up the Flask Configuration===
+=== Setting up the Flask Configuration ===
 
+# Select “Current File” then “Edit Configurations…” [[images/Picture59.png]]
+# Click “Add new run configuration…” and select “Flask Server” from the drop-down menu. [[images/Picture60.png]]
+# Set the target to “App.py”, Set “FLASK_ENV:” to “development” and enable “FLASK_DEBUG”.  Make sure the Python interpreter is selected in “Python Interpreter”.  Then click “OK”. [[images/Picture61.png]]
+# Install any missing requirements if you get a message that they ae missing by clicking “Install requirements”. [[images/Picture62.png]]
+# If you had to install any missing requirements, make sure both requirements are selected and click “Install”.  Wait for requirements to install. [[images/Picture63.png]]
+# If the prompt to install the requirements does not appear in the PyCharm IDE, use the PyCharm terminal to install Flask and Gunicorn by entering the following commands: pip install flask and then pip install gunicorn.  Wait for the pip installations to complete. [[images/Picture64.png]][[images/Picture65.png]][[images/Picture66.png]]
+
+=== Run the Task Management System from PyCharm ===
 
 
 
