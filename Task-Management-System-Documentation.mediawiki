@@ -384,6 +384,12 @@ To fix this, change the port number in the app.py code below the if __name__ == 
 
 === Modifying Source code, Adding and Testing New Features === 
 
+'''WARNING: ONLY MODIFY THE SOURCE CODE IF YOU HAVE EXPERIENCE WITH AND UNDERSTAND PYTHON 3, SQL, SQLITE, HTML, CSS, JAVASCRIPT, FLASK, DOCKER AND DOCKERFILES, GUNICORN AND GIT.  EDITING THESE FILES WITHOUT THE RIGHT KNOWHOW MAY DAMAGE THE TASK MANAGEMENT SYSTEM, RENDERING THE APPLICATION INOPERABLE AND/OR CORRUPT THE DATABASE RESULTING IN PERMANENT DATA LOSS!  ALWAYS BACK UP THE ORIGIONAL APPLICATION AND USE VERSION CONTROL ON YOUR OWN GIT REPOSITORY IN CASE THE APPLICATION GETS DAMAGED.  THE SOFTWARE AUTHOUR CANNOT BE HELD RESPONSIBLE FOR DAMAGE CAUSED BY A THIRD PARTY MODIFYING THE SOURCE CODE.'''
+
+==== Suggested Modifications ====
+===== Editing the List of Common Password to be Banned =====
+You can change the list of common passwords in the commonPasswords global variable.
+Open app.py in PyCharm edit the global variable on lines 29-41, save the edit, run the application to test it,  if it works, you can commit to your git repository or Docker repository for deployment.
 
 
 
