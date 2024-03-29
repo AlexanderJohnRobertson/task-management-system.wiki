@@ -437,10 +437,9 @@ This section is for deploying the Task Management System online using a webhosti
 # Set the Instance Type to a subscription dependent on your organisation's needs. [[images/Picture106.png]]
 # Click “Create Web Service”. [[images/Picture107.png]]
 # Wait for Render.com to build and deploy the Task Management Web Service [[images/Picture108.png]][[images/Picture109.png]]
-# The Task Management Web Service deployment is now live.  Click the link to view the web service.[[images/Picture110.png]][[images/Picture111.png]]
+# The Task Management Web Service deployment is now live.  Click the link to view the web service.[[images/Picture110.png]][[images/Picture111.png]][[images/Picture112.png]]
 # The Task Management System Web Service is now ready to set up and use.
 # You have now created a Continuous Integration / Continuous Deployment (CI/CD) Pipeline with PyCharm (Code and test (e.g. unit testing))  Git  GitHub  Render.com (Build, Deploy and Release)  Task Management System as the process is automated as soon as you push to the Git repository from the PyCharm terminal, the Task Management System is deployed on Render.com.  Render.com automatically detects new commits and pushes to the Git repository and will then automatically rebuild and redeploy the application.
-[[images/Picture112.png]]
 [[images/Picture113.png]]
 [[images/Picture114.png]]
 [[images/Picture115.png]]
@@ -448,5 +447,6 @@ This section is for deploying the Task Management System online using a webhosti
 [[images/Picture117.png]]
 [[images/Picture118.png]]
 [[images/Picture119.png]]
+[[images/Picture120.png]]
 
 === Deploy using Docker or other containerisation platforms ===
