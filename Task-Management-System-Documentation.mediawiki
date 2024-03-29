@@ -348,6 +348,43 @@ To fix this, change the port number in the app.py code below the if __name__ == 
 === Setting up and pushing to Git repository (Version Control) ===
 # Make sure hidden files are visible on your computer’s file browser.
 ## Windows:
-### Select the … icon in File Explorer.
+### Select the … icon in File Explorer. [[images/Picture73.png]]
+### Select “⚙️Options” from the drop-down menu. [[images/Picture74.png]]
+### Select "View” then “Show hidden files, folders and drives” radio button and then click “OK”. [[images/Picture75.png]]
+### The .git folder will now be visible. [[images/Picture76.png]]
+## macOS:
+### Navigate to the task-management-system or task-management-system-clean-install directory in Finder.  
+### Press ‘Command’ + ‘Shift’ + . (Full Stop key).
+### The .git folder will be visible. 
+## Linux:
+### Enter the command “ls -a” into the Terminal in the task-management-system or task-management-system-clean-install directory and .git will be visible.
+### Press ‘Ctrl+H’ in File Manager to view hidden files and folders that will make the .git folder visible.
+# Delete the existing .git folder.[[images/Picture77.png]][[images/Picture78.png]]
+# Create a GitHub account if you haven’t already got one. You can also choose to host your Git repository elsewhere such as on GitLab, Amazon AWS CodeCommit, Bitbucket, Microsoft Azure DevOps, SourceForge etc. GitHub will be used for demonstration purposes.
+# Create a git repository on GitHub.com (or other Git version control platform)
+## On your GitHub Dashboard, click “New” next to “Top Repositories”.[[images/Picture79.png]]
+## Choose a name for your GitHub repository, add a description (optional), choose if you want to make your repository public or private, choose license (optional) and then click “Create Repository”.[[images/Picture80.png]]
+## Your GitHub repository will now be created.[[images/Picture81.png]]
+# Make sure the current working directory matches the location of the Task Management System source code you have downloaded by entering the command “pwd” into the PyCharm terminal. [[images/Picture82.png]]
+# Set up the local Git repository in PyCharm by entering the following Git commands into the PyCharm terminal in the following order:
+## git init
+## git add .
+## git commit -m “first commit”
+## git branch -M main
+## git remote add origin https://github.com/<GitHub-username>/<git-repository-name>.git
+## git push -u origin main
+[[images/Picture83.png]]
+[[images/Picture84.png]]
+# Refresh the GitHub repository page on github.com to view the contents that you have pushed to your repository. [[images/Picture85.png]]
+# Your Git repository is now ready to use.
+# For future commits to your Git repository, you only need to enter the three following Git commands into the PyCharm terminal each time:
+## git add .
+## git commit -m “<your message here>”
+## git push origin main
+
+=== Modifying Source code, Adding and Testing New Features === 
+
+
+
 
 
