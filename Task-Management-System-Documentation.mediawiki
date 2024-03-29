@@ -567,42 +567,42 @@ To log out, simply click the “Log Out" button in the top right corner of the n
 == Managing Your Account ==
 === View Your Account Details ===
 # Select “View Account Details” from the “Manage Account” dropdown menu. [[images/Picture170.png]]
-# You will be redirected to the Your Account Details page.[[images/Picture166.png]][[images/Picture171.png]]
+# You will be redirected to the Your Account Details page.[[images/Picture171.png]][[images/Picture172.png]]
 
 === Changing your Account Details ===
-# Select “Change Account Details” from the “Manage Account” dropdown menu.[[images/Picture172.png]]
-# You will be redirected to the Update Account Details page where you can change all your account details except your username and password which are done on a different page.  You also cannot change your account type or blocked status – only an administrator or Root user can do this.  [[images/Picture173.png]]
+# Select “Change Account Details” from the “Manage Account” dropdown menu.[[images/Picture173.png]]
+# You will be redirected to the Update Account Details page where you can change all your account details except your username and password which are done on a different page.  You also cannot change your account type or blocked status – only an administrator or Root user can do this.  [[images/Picture174.png]]
 # Fill in the Update Account Details Form and click the “Update Account Details” button.
-# You will be redirected to the User Home page with a message saying, “Account Details Updated Successfully”.[[images/Picture174.png]]
-# You can view your updated account details in the View Account Details page.[[images/Picture175.png]]
+# You will be redirected to the User Home page with a message saying, “Account Details Updated Successfully”.[[images/Picture175.png]]
+# You can view your updated account details in the View Account Details page.[[images/Picture176.png]]
 
 === Changing your Username ===
-# Select “Change Username” from the “Manage Account” dropdown menu. [[images/Picture176.png]]
+# Select “Change Username” from the “Manage Account” dropdown menu. [[images/Picture177.png]]
 # You will be required to Change Username form page.
 # Fill in the Change Username form with:
 ## Your current username
 ## Your new username
 ## Confirm your new username so you remember it and prevent accidental changes.
 ## Enter your password to confirm your username change, for security to prevent unauthorized username changes and to prevent accidental username changes.
-# Click the “Change Username” button.[[images/Picture177.png]]
-# You will be redirected to the User Home Page with a message saying, “Username changes successfully!”.[[images/Picture178.png]]
-# You can view your username change in the View Account details page.[[images/Picture179.png]]
+# Click the “Change Username” button.[[images/Picture178.png]]
+# You will be redirected to the User Home Page with a message saying, “Username changes successfully!”.[[images/Picture179.png]]
+# You can view your username change in the View Account details page.[[images/Picture180.png]]
 
 === Changing your Password ===
-# Select “Change Password” from the “Manage Account” dropdown menu. [[images/Picture180.png]]
+# Select “Change Password” from the “Manage Account” dropdown menu. [[images/Picture181.png]]
 # You will be redirected to the Change Password form page.
 # Fill in the Change Password form:
 ## Username – Your current username.
 ## Existing Password – for security to prevent unauthorised and accidental password changes.
 ## New Password – must meet the following requirements: Minimum length of 10 characters, at least one capital letter, one lowercase letter, one number, one special ASCII, UTF or Unicode character and must not be a common password.
 ## Confirm new password so you are less likely to forget it.
-# Click the “Change Password” button.[[images/Picture181.png]]
-# You will be redirected to the User Home page showing a message saying, “Password Changed Successfully”.[[images/Picture182.png]]
+# Click the “Change Password” button.[[images/Picture182.png]]
+# You will be redirected to the User Home page showing a message saying, “Password Changed Successfully”.[[images/Picture183.png]]
 # You will not be able to view your password in the View Account Details page because of security and privacy reasons.
 
 === Deleting your Account ===
 '''WARNING: DELETING YOUR ACCOUNT WILL BE PERMANENT.'''
-# Select “Delete Account” from the “Manage Account” dropdown menu.[[images/Picture183.png]]
+# Select “Delete Account” from the “Manage Account” dropdown menu.[[images/Picture184.png]]
 # You will be redirected to the Delete Account form page.
 # Fill in the Delete Account form:
 ## Username
