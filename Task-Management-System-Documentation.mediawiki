@@ -557,7 +557,7 @@ To log out, simply click the “Log Out" button in the top right corner of the n
 # Then click the “Update Task” button.[[images/Picture160.png]]
 # You will be redirected to the View Tasks page where you can view the updated task.[[images/Picture161.png]]
 
-== Delete Tasks – Administrators and Root users only. ==
+=== Delete Tasks – Administrators and Root users only. ===
 # Select “Delete Task” from the “Manage Tasks” dropdown menu.[[images/Picture162.png]]
 # You will be redirected to the Delete Task form.
 # Enter both the Task ID and Task Title into the form.  The Task ID and Task Title must match to help prevent accidental deletion.  In the example screenshot, Task 4 will be deleted.[[images/Picture163.png]]
@@ -565,3 +565,51 @@ To log out, simply click the “Log Out" button in the top right corner of the n
 # You will be redirected to the View Tasks page, and you will see that the task (Task 4 in this case) has been deleted from the database.[[images/Picture164.png]]
 
 == Managing Your Account ==
+=== View Your Account Details ===
+# Select “View Account Details” from the “Manage Account” dropdown menu. [[images/Picture165.png]]
+# You will be redirected to the Your Account Details page.[[images/Picture166.png]][[images/Picture167.png]]
+
+=== Changing your Account Details ===
+# Select “Change Account Details” from the “Manage Account” dropdown menu.[[images/Picture168.png]]
+# You will be redirected to the Update Account Details page where you can change all your account details except your username and password which are done on a different page.  You also cannot change your account type or blocked status – only an administrator or Root user can do this.  [[images/Picture169.png]]
+# Fill in the Update Account Details Form and click the “Update Account Details” button.
+# You will be redirected to the User Home page with a message saying, “Account Details Updated Successfully”.[[images/Picture170.png]]
+# You can view your updated account details in the View Account Details page.[[images/Picture171.png]]
+
+=== Changing your Username ===
+# Select “Change Username” from the “Manage Account” dropdown menu. [[images/Picture171.png]]
+# You will be required to Change Username form page.
+# Fill in the Change Username form with:
+## Your current username
+## Your new username
+## Confirm your new username so you remember it and prevent accidental changes.
+## Enter your password to confirm your username change, for security to prevent unauthorized username changes and to prevent accidental username changes.
+# Click the “Change Username” button.[[images/Picture172.png]]
+# You will be redirected to the User Home Page with a message saying, “Username changes successfully!”.[[images/Picture173.png]]
+# You can view your username change in the View Account details page.[[images/Picture174.png]]
+
+=== Changing your Password ===
+# Select “Change Password” from the “Manage Account” dropdown menu. [[images/Picture174.png]]
+# You will be redirected to the Change Password form page.
+# Fill in the Change Password form:
+## Username – Your current username.
+## Existing Password – for security to prevent unauthorised and accidental password changes.
+## New Password – must meet the following requirements: Minimum length of 10 characters, at least one capital letter, one lowercase letter, one number, one special ASCII, UTF or Unicode character and must not be a common password.
+## Confirm new password so you are less likely to forget it.
+# Click the “Change Password” button.[[images/Picture175.png]]
+# You will be redirected to the User Home page showing a message saying, “Password Changed Successfully”.[[images/Picture176.png]]
+# You will not be able to view your password in the View Account Details page because of security and privacy reasons.
+
+=== Deleting your Account ===
+'''WARNING: DELETING YOUR ACCOUNT WILL BE PERMANENT.'''
+# Select “Delete Account” from the “Manage Account” dropdown menu.[[images/Picture177.png]]
+# You will be redirected to the Delete Account form page.
+# Fill in the Delete Account form:
+## Username
+## Password – security to prevent unauthorized and malicious account deletion.
+## Confirm Password – security to prevent accidental account deletion.
+# Click the “Delete Account” button.[[images/Picture178.png]]
+# You will be redirected to the Task Management System landing page with a message saying, “Account Deleted Successfully!”.[[images/Picture179.png]]
+# You will now be unable to log in proving that your account has been deleted.  Instead, you will receive an error message saying, “Username does not exist” (See second screenshot). [[images/Picture180.png]][[images/Picture181.png]]
+
+== Managing Users and Administrative Tasks – Administrators and Root User Only ==
