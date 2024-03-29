@@ -468,4 +468,9 @@ This section is for deploying the Task Management System online using a webhosti
 = Using the Task Management System = 
 
 == First Time Setup ==
+# On the deployment platform of choice such as Render.com or Docker, open the link to the Task Management System (See Installation instructions above for details). [[images/Picture133]]
+# Fill in the First Time Setup form to create a Root user.  Please note that the username is “Root” and cannot be changed for this user. All fields must be filled in with valid information.  The password must be at least 10 characters long, have at least one uppercase letter, one lowercase letter, one number and one special character.  The special character(s) must be an ASCII character due to technical limitations with the emailing function. Then click “Create Root User”.  The password must be a common password.[[images/Picture134]]
+# You will be redirected to the User home page and receive an email with the password you entered.[[images/Picture135]][[images/Picture136]]
+# The Task Management System is now ready for use.
 
+== Logging out ==
