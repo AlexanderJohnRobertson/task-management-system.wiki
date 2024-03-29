@@ -226,25 +226,25 @@ These are instructions on how to install and set up the Task Management System a
 # Copy the following Docker pull command: docker pull alexjrobertson/taskmanagementsystemcleaninstall into the computer terminal, Command Prompt or PowerShell for download for a clean installation of the Task Management System container.  Copy the following Docker pull command: docker pull alexjrobertson/taskmanagementsystem into the computer terminal, Command Prompt or PowerShell for the Task Management System Container with example data, users, tasks and projects.  When using Docker on Linux, you may be required to type ‘sudo’ before entering the Docker commands or else you may get a ‘permission denied’ or ‘access denied’ error.  You may also be prompted to enter your computer password (must be an administrator, root or superuser password) into the Linux terminal.  This applies to all Docker commands when using Linux.
 # Enter the following Docker command to run the container: docker container run -d -p 5000:5000 alexjrobertson/taskmanagementsystemcleaninstall:latest for the clean installation and docker container run -d -p 5000:5000 alexjrobertson/taskmanagementsystem:latest for the Task Management System with example data, users, tasks and projects.  The port number in red can be changed to suit the specific need of the host running the Task Management System.  This is especially important if you have multiple containers running or multiple applications using localhost as two applications or containers cannot share the same port.
 
-[[images/Picture5]]
-[[images/Picture6]]
-[[images/Picture7]]
-[[images/Picture8]]
+[[images/Picture5.png]]
+[[images/Picture6.png]]
+[[images/Picture7.png]]
+[[images/Picture8.png]]
 
 # You can also run the Task Management System containers by clicking the play ▶ buttons beneath the Actions page below the Actions tab on the Images page. Then open Optional Settings in the popup menu that appears and assign a port to the container and then click Run.  See the screenshot below for an example.
 
-[[images/Picture9]]
-[[images/Picture10]]
+[[images/Picture9.png]]
+[[images/Picture10.png]]
 
 # Type localhost:<port number> e.g. localhost:5000 or localhost:5500 into the web browser address bar and press enter.  The port you enter must be the same as the one you entered in the docker container run command.  The Task Management System Setup page or Landing page (Home / index.html) will appear.
 
-[[images/Picture11]]
+[[images/Picture11.png]]
 
 # Fill in the fields in the form then click the Create Root User button.  The Root username cannot be changed.  The password must be a minimum length of 10 characters, have at least one capital letter, one lowercase letter, one number and one special character (ASCII characters only).  The password must not be a common password.  See the screenshot below for an example.
 
-[[images/Picture12]]
-[[images/Picture13]]
-[[images/Picture14]]
+[[images/Picture12.png]]
+[[images/Picture13.png]]
+[[images/Picture14.png]]
 
 # The Task Management System is ready to use.
 # For the Task Management System with example data, users, tasks and projects:
@@ -253,7 +253,7 @@ These are instructions on how to install and set up the Task Management System a
 ## The username for a standard user is Birmingham888 and the password is SouthSide123@ 
 # To stop the Task Management System Docker containers, Click the Stop ◼ buttons below the Actions tab on the Containers page on Docker Desktop or type docker stop <container_id> where <container_id> is the ID number or name of the container.  See the two screenshots below for an example.
 
-[[images/Picture15]]
-[[images/Picture16]]
+[[images/Picture15.png]]
+[[images/Picture16.png]]
 
 
