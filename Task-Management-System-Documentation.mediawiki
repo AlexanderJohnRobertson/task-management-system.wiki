@@ -1,6 +1,77 @@
 = Introduction =
 The Task Management System is a Python-based web application that manages tasks and projects for an organization to help the organisation keep track of tasks and their associated projects.  Features include a database that contains three tables (one with a list of tasks, another with a list of projects and thirdly with a list of users), user roles (Administrator, Root User, Standard User), Create, Read, Update and Delete functionality for tasks, projects and users.  Administrators have full control of the Task Management system (Add, Update, View and Delete tasks and projects, manage other users (change account type and password, view details of all users, delete users, block and unblock users), factory reset the Task Management System, and manage their own account.  Standard users are restricted therefore can only add and view tasks and projects, view and manage their own account.  Standard users cannot update or delete tasks and projects, view and manage other users or factory reset the Task Management system.  For security, authentication is required for all users and all accounts are password protected.  The passwords are encrypted and stored as hashes in the database in the event the application or database gets hacked, randomly generated session IDs authenticate each session, Passwords are required to have minimum length of 10 characters and must contain at least one uppercase letter, one lowercase letter, one number, one special character and must not be a common password.  The Task Management System is cross-platform and can run as a container on a computer or server running Windows, Mac OS or Linux with Docker installed, hosted online as a web service on hosting sites such as Render.com linked to a GitHub repository (It could also be hosted on other web hosting platforms that are compatible with Python 3.12, Flask and Gunicorn).  You can also deploy the Task Management System directly from its source code by cloning its Git repository, run app.py in a suitable Python IDE such as PyCharm and have the Python 3.12 interpreter installed on your computer, then deploy on a containerisation platform of your choice such as Docker (others may require the Dockerfile to be replaced with their own containerisation file) or on a web hosting platform such as Render.com.
 
+= End User License Agreement =
+IMPORTANT – YOU MUST AGREE TO THE TASK MANAGEMENT SYSTEM’S GNU AGPLv3 LICENSE BEFORE YOU CAN USE THIS PRODUCT IN ANY WAY.
+The full license agreement is available in a separate document. The Task Management System is open source with the copyleft GNU Affero General Public License.
+You must comply with the following permissions, conditions and limitations when using, managing, downloading, installing, setting up, distributing, deploying, or modifying the Task Management System as stated in the table below in accordance with the open-source GNU Affero General Public License Agreement. Failure to comply can result in legal action under U.K. law, international law, and local laws of your country where you are using this software.
+The GNU Affero General Public License Agreement is available here: https://www.gnu.org/licenses/agpl-3.0.en.html 
+
+
+{| class="wikitable"
+|+ Comparison Table
+|-
+! Permissions !! Conditions !! Limitations
+|-
+| Commercial Use is Authorised || You Must Disclose the Original Source || Liability – We cannot be held liable for any damage or data loss caused by modifications.
+|-
+| Distribution is Authorised || You Must Include License and Copyright Notice || Warranty – Modified code is not covered by warranty.
+|-
+| Modification is Authorised || Network use is Distribution || 
+|-
+| Patent Use is Authorised || You Must Use the Same License || 
+|-
+| Private Use is Authorised || You Must State Changes (Choose an open source license, 2007) || 
+|}
+
+
+= Terms of Use =
+IMPORTANT – YOU MUST AGREE TO THE TERMS OF USE BEFORE YOU CAN USE THE TASK MANAGEMENT SYSTEM IN ANY WAY.
+# You must accept the license agreement (see above).
+# You must comply with the license agreement and must not violate it or else you could face legal action under U.K. law, international law, and local laws in the country you are using this software.
+# You must not violate the terms of use or else you could face legal action under U.K. law, international law, and local laws in the country you are using this software.
+# You must not use the Task Management System for illegal purposes or to support criminal activity.
+# You must not modify and redistribute the Task Management System by inserting malicious code in any language into the source code to turn it into malware.  This includes but not limited to:
+## Viruses
+## Trojans	
+## Worms
+## Adware and Malvertising
+## Spyware
+## Ransomware
+## Rootkits
+## Browser Hijackers
+## Potentially Unwanted Programs
+## Cryptominers
+## Keyloggers
+## Password Stealers
+## Hack tools.
+## Browser Hijackers
+## Links to third party malware websites, scam websites and spam websites
+## Spambots, Bots and Botnets
+## Exploits
+## Backdoors
+## Logic Bombs
+## (Distributed) Denial of Service Attack
+## Fileless Malware
+# You must comply the relevant laws and regulations of the country(s) you are using the Task Management System in and not break them.  Failure to comply can result in civil and criminal prosecution. These include:
+## Data Protection Act and General Data Protection Regulations
+## Computer Misuse Act
+## Communications Act and Malicious Communications Act
+## Telecommunications Act.
+# You must not use the Task Management System or modify it in a way to facilitate cybercrimes.  This includes but is not limited to:
+## Malware (see above for examples)
+## Break the laws listed above.
+## Hacking
+## Spying and espionage
+## Identity Theft
+## Any type of fraud
+## Phishing
+## Spam
+## Scams
+# You must not redistribute this software with a proprietary license and sell it for money and pretend it’s your own or with any other type of license.  The license must stay the same.
+# As the software is currently free, you must not sell it for any amount of money.
+
+
 = System Requirements =
 == Docker Deployment (Windows) ==
 * Computer must meet the system requirements to run Docker and a compatible web browser.
