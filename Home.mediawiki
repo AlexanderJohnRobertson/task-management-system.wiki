@@ -1,0 +1,3 @@
+* Welcome to the task-management-system wiki!
+* Please vist this page for the Task Management System Documentation: [[Task Management System Documentation]]
+* License Agreement: [[Task Management System GNU AGPLv3 License Agreement]]
